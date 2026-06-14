@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CocoPure | Premium Organic Coconut Products</title>
+    <meta name="description" content="Discover CocoPure's premium range of organic, cold-pressed coconut oil, hydrating coconut water, low-GI sugar, and handcrafted eco-friendly coconut bowls.">
+    <meta name="keywords" content="organic coconut oil, coconut water, coconut sugar, coconut bowls, eco friendly kitchen, cold pressed coconut oil">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- SEO Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "CocoPure",
+      "image": "images/cocopure_hero.png",
+      "description": "Premium organic, sustainably-sourced coconut products.",
+      "telephone": "+1-800-555-COCO",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Palm Breeze Way",
+        "addressLocality": "Maui",
+        "addressRegion": "HI",
+        "postalCode": "96708",
+        "addressCountry": "US"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5zm-1.5-3.5c-.55 0-1-.45-1-1V8c0-.55.45-1 1-1s1 .45 1 1v5c0 .55-.45 1-1 1z"/>
+                </svg>
+                <span>Coco<span>Pure</span></span>
+            </a>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#benefits" class="nav-link">Benefits</a>
+                <a href="#shop" class="nav-link">Shop</a>
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link btn-contact-nav">Contact Us</a>
+            </nav>
+
+            <!-- Navigation Icons -->
+            <div class="nav-actions">
+                <button class="cart-trigger" id="cart-btn" aria-label="Open Shopping Cart">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tagline">
+                        <span class="tag-badge">100% Organic & Pure</span>
+                        <span class="tag-line">Sustainably Harvested</span>
+                    </div>
+                    <h1 class="hero-title">Nourish Your Body with Nature's <span>Purest Gift</span></h1>
+                    <p class="hero-description">Experience the rejuvenating power of premium cold-pressed, organic coconuts. Hand-harvested and crafted to perfection for your wellness, pantry, and eco-friendly lifestyle.</p>
+                    <div class="hero-actions">
+                        <a href="#shop" class="btn btn-primary" id="hero-cta-shop">Shop Coconuts</a>
+                        <a href="#story" class="btn btn-outline" id="hero-cta-story">Our Sourcing</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Bio-degradable</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">0%</span>
+                            <span class="stat-label">Additive Preservatives</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="images/cocopure_hero.png" alt="CocoPure fresh coconuts and products" class="hero-image" id="hero-img">
+                        <div class="floating-badge badge-top">
+                            <span class="badge-icon">🌴</span>
+                            <span class="badge-text">Directly from Maui</span>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <span class="badge-icon">⭐</span>
+                            <span class="badge-text">4.9/5 Rating (5k+ reviews)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#benefits" aria-label="Scroll to Benefits">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section" id="benefits">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Why Choose CocoPure?</span>
+                    <h2 class="section-title">The Coconut Difference</h2>
+                    <p class="section-description mx-auto">We do things differently. From single-origin farming to zero-waste processing, here is how we bring nature's gold straight to your doorstep.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card card-interactive" id="benefit-organic">
+                        <div class="benefit-icon-wrapper">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">100% Certified Organic</h3>
+                        <p class="benefit-text">Cultivated in pristine volcanic soil without any chemical fertilizers, GMOs, or synthetic pesticides. Just pure rain and island sun.</p>
+                    </div>
+
+                    <div class="benefit-card card-interactive" id="benefit-pressed">
+                        <div class="benefit-icon-wrapper">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Cold-Pressed Freshness</h3>
+                        <p class="benefit-text">Our oil is cold-pressed within hours of harvest to locking in rich lauric acids, fresh natural aromas, and raw nutrients.</p>
+                    </div>
+
+                    <div class="benefit-card card-interactive" id="benefit-waste">
+                        <div class="benefit-icon-wrapper">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Zero Waste Philosophy</h3>
+                        <p class="benefit-text">We utilize every part of the coconut. Milk and oil for nourishment, sugar from the sap, and husks for eco-friendly bowls.</p>
+                    </div>
+
+                    <div class="benefit-card card-interactive" id="benefit-fair">
+                        <div class="benefit-icon-wrapper">
+                            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 14v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="benefit-title">Fair Trade & Sustainable</h3>
+                        <p class="benefit-text">We support our local micro-farmers with fair living wages and work together on tropical soil regeneration projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Showcase (Shop) -->
+        <section class="shop-section" id="shop">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Our Curated Collection</span>
+                    <h2 class="section-title">Shop Organic Coconut Products</h2>
+                    <p class="section-description mx-auto">Explore our range of healthy, delicious, and eco-friendly products made from the finest hand-selected coconuts.</p>
+                </div>
+
+                <!-- Product Filters -->
+                <div class="product-filters" id="filters-container">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Products</button>
+                    <button class="filter-btn" data-filter="wellness" id="filter-wellness">Wellness & Beauty</button>
+                    <button class="filter-btn" data-filter="pantry" id="filter-pantry">Pantry Essentials</button>
+                    <button class="filter-btn" data-filter="eco" id="filter-eco">Eco-Friendly Living</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be generated dynamically by JavaScript for interactivity -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="story-section" id="story">
+            <div class="container story-container">
+                <div class="story-visual">
+                    <div class="video-placeholder">
+                        <div class="video-bg-overlay"></div>
+                        <img src="images/cocopure_hero.png" alt="Coconut harvesting process" class="story-img">
+                        <button class="play-btn" id="story-video-play" aria-label="Play Sourcing Video">
+                            <span class="play-icon">▶</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="story-content">
+                    <span class="section-subtitle">Rooted in Tradition</span>
+                    <h2 class="section-title">Harvested with Love, Crafted with Intention</h2>
+                    <p class="story-text">Our journey begins on the sunny coastlines of Maui, Hawaii, where our farming partners climb tall coconut palms using traditional, pesticide-free techniques passed down through generations.</p>
+                    <p class="story-text">Every coconut is selected by hand at its peak maturity. We believe in minimal processing to maintain maximum vitality. When you purchase from CocoPure, you aren't just buying a product—you're supporting a circular economy that gives back to the earth.</p>
+                    <div class="story-badges">
+                        <div class="story-badge">
+                            <span class="badge-num">100%</span>
+                            <span class="badge-name">Purity Guaranteed</span>
+                        </div>
+                        <div class="story-badge">
+                            <span class="badge-num">Zero</span>
+                            <span class="badge-name">Microplastics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Real Stories</span>
+                    <h2 class="section-title">Loved by Conscious Customers</h2>
+                </div>
+
+                <!-- Testimonial Slider -->
+                <div class="testimonial-slider-wrapper">
+                    <div class="testimonial-slider" id="testimonial-slider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active" data-index="0">
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-text">"The extra virgin coconut oil is an absolute game changer! I use it for makeup removal, skin moisturizer, and in all my vegan baking. The scent is heavenly—so fresh and natural, not chemical like others."</blockquote>
+                            <div class="testimonial-author">
+                                <span class="author-name">Sarah Jenkins</span>
+                                <span class="author-title">Wellness Enthusiast</span>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide" data-index="1">
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-text">"Their coconut bowls are so beautifully polished! They make my morning smoothie bowls feel like a tropical holiday breakfast. Love knowing they are upcycled from discarded husks."</blockquote>
+                            <div class="testimonial-author">
+                                <span class="author-name">David Chen</span>
+                                <span class="author-title">Culinary Photographer</span>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide" data-index="2">
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                            <blockquote class="testimonial-text">"As a health coach, I recommend the low-GI coconut sugar to all my clients. CocoPure's sugar is exceptionally fine and has a delicious light caramel note that fits perfectly in morning coffees!"</blockquote>
+                            <div class="testimonial-author">
+                                <span class="author-name">Elena Rostova</span>
+                                <span class="author-title">Certified Nutritionist</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Controls -->
+                    <div class="testimonial-controls">
+                        <button class="control-btn prev" id="slider-prev" aria-label="Previous Testimonial">←</button>
+                        <div class="slider-dots" id="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="control-btn next" id="slider-next" aria-label="Next Testimonial">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Newsletter Section -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-container">
+                <div class="newsletter-card">
+                    <h3 class="newsletter-title">Join the Coco Club</h3>
+                    <p class="newsletter-description">Subscribe to get 15% off your first order, plus updates on new harvests, eco-tips, and delicious recipes.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="input-group">
+                            <input type="email" id="newsletter-email" placeholder="Your email address" required aria-label="Email address">
+                            <button type="submit" class="btn btn-primary" id="newsletter-submit">Subscribe</button>
+                        </div>
+                    </form>
+                    <div id="newsletter-message" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Sidebar Drawer -->
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-drawer-overlay" id="cart-overlay"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-drawer-header">
+                <h3>Your Cart (<span id="cart-drawer-count">0</span>)</h3>
+                <button class="cart-close" id="cart-close-btn" aria-label="Close Shopping Cart">×</button>
+            </div>
+            
+            <div class="cart-drawer-body" id="cart-items-container">
+                <!-- Dynamic Cart Items -->
+                <div class="empty-cart-msg" id="empty-cart-msg">
+                    <span class="empty-icon">🥥</span>
+                    <p>Your cart is currently empty.</p>
+                    <a href="#shop" class="btn btn-primary" id="cart-continue-shopping">Browse Shop</a>
+                </div>
+            </div>
+            
+            <div class="cart-drawer-footer" id="cart-summary-container">
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span class="summary-price" id="cart-subtotal">$0.00</span>
+                </div>
+                <p class="shipping-notice">Shipping & taxes calculated at checkout.</p>
+                <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Custom Success/Checkout Modal -->
+    <div class="modal-wrapper" id="success-modal" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="modal-close" id="modal-close-btn" aria-label="Close Modal">×</button>
+            </div>
+            <div class="modal-body text-center">
+                <div class="success-icon">🎉</div>
+                <h3 class="modal-title" id="modal-title-text">Thank You for Your Order!</h3>
+                <p class="modal-message" id="modal-msg-text">We are processing your organic products. Your order confirmation and tracking details will be sent to your email shortly.</p>
+                <button class="btn btn-primary" id="modal-ok-btn">Return to Shop</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col col-brand">
+                <a href="#" class="logo footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5zm-1.5-3.5c-.55 0-1-.45-1-1V8c0-.55.45-1 1-1s1 .45 1 1v5c0 .55-.45 1-1 1z"/>
+                    </svg>
+                    <span>Coco<span>Pure</span></span>
+                </a>
+                <p class="brand-text">Premium, certified organic coconut products sustainably grown and hand-harvested on the beautiful island of Maui, Hawaii.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Shop Collection</h4>
+                <ul class="footer-links">
+                    <li><a href="#shop">Extra Virgin Oil</a></li>
+                    <li><a href="#shop">Hydrating Coconut Water</a></li>
+                    <li><a href="#shop">Organic Coconut Sugar</a></li>
+                    <li><a href="#shop">Handcrafted Bowls</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Our Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#benefits">The Sourcing Process</a></li>
+                    <li><a href="#">Sustainable Living</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Help & Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container copyright-bar">
+            <p>&copy; 2026 CocoPure LLC. All rights reserved. Created for premium wellness living.</p>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
